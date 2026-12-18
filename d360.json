@@ -250,6 +250,16 @@
           ]
         }
       ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "stg-probe/README.md"
+        }
+      ]
     }
   ]
 }
