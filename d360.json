@@ -184,6 +184,72 @@
           "path": "stg-probe/stg-probe-1.md"
         }
       ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "stg-fold/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "stg-fold/stg-fold-child.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "stg-dup/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "stg-dup/stg-dup-seed.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "stg-conf/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "stg-conf/stg-conf-art.md"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
