@@ -226,6 +226,16 @@
               "path": "stg-dup/stg-dup-seed.md"
             }
           ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "stg-dup/stg-d20.md"
+            }
+          ]
         }
       ]
     },
