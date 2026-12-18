@@ -1,94 +1,187 @@
 {
   "serializerVersion": 1,
   "languages": [
-    { "code": "en", "default": true }
+    {
+      "code": "en",
+      "default": true
+    }
   ],
   "nodes": [
     {
       "paths": [
-        { "langs": ["en"], "path": "start-here/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "start-here/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "start-here/what-a-lotus-project-is.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "start-here/what-a-lotus-project-is.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "start-here/a-tour-of-the-repository.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "start-here/a-tour-of-the-repository.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "start-here/your-first-change.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "start-here/your-first-change.md"
+            }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "writing/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "writing/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "writing/the-editor.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "writing/the-editor.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "writing/blocks.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "writing/blocks.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "writing/reuse.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "writing/reuse.md"
+            }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "review-and-publishing/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "review-and-publishing/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "review-and-publishing/branches-and-review.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "review-and-publishing/branches-and-review.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "review-and-publishing/publishing.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "review-and-publishing/publishing.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "review-and-publishing/when-two-people-edit.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "review-and-publishing/when-two-people-edit.md"
+            }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "your-readers/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "your-readers/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "your-readers/the-knowledge-base-site.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "your-readers/the-knowledge-base-site.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "your-readers/search.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "your-readers/search.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "your-readers/feedback.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "your-readers/feedback.md"
+            }
           ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "stg-probe/stg-probe-1.md"
         }
       ]
     }
