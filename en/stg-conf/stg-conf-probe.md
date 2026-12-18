@@ -1,4 +1,4 @@
 ---
 title: stg conf probe
 ---
-Conf probe body v1.
+Conf probe body v2.
