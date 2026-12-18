@@ -280,6 +280,28 @@
           "path": "stg-probe/README.md"
         }
       ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "stg-img/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "stg-img/stg-img-art.md"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
