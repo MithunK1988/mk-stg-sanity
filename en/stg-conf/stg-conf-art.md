@@ -1,6 +1,6 @@
 ---
 title: stg conf art
 ---
-CONF line one R0.
+CONF line one GIT R1.
 
 CONF line two.
