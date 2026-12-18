@@ -258,6 +258,16 @@
               "path": "stg-conf/stg-conf-art.md"
             }
           ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "stg-conf/stg-conf-probe.md"
+            }
+          ]
         }
       ]
     },
