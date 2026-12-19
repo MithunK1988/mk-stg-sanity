@@ -4,6 +4,9 @@
     {
       "code": "en",
       "default": true
+    },
+    {
+      "code": "ar"
     }
   ],
   "nodes": [
@@ -11,7 +14,8 @@
       "paths": [
         {
           "langs": [
-            "en"
+            "en",
+            "ar"
           ],
           "path": "start-here/README.md"
         }
@@ -21,7 +25,8 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "ar"
               ],
               "path": "start-here/what-a-lotus-project-is.md"
             }
@@ -53,7 +58,8 @@
       "paths": [
         {
           "langs": [
-            "en"
+            "en",
+            "ar"
           ],
           "path": "writing/README.md"
         }
