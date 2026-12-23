@@ -308,6 +308,28 @@
           ]
         }
       ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "test-ffdac-cat-1798012990502/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "test-ffdac-cat-1798012990502/test-ffdac-art-1798012993724.md"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
