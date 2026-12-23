@@ -308,16 +308,6 @@
           ]
         }
       ]
-    },
-    {
-      "paths": [
-        {
-          "langs": [
-            "en"
-          ],
-          "path": "test-ffdac-cat-1798008528801/README.md"
-        }
-      ]
     }
   ]
 }
